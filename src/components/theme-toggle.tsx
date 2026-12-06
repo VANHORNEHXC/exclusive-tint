@@ -35,7 +35,11 @@ export function ThemeToggle() {
     const next: Theme = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
     document.documentElement.style.colorScheme = next;
-    try { localStorage.setItem(THEME_KEY, next); } catch { /* The visual switch still works when storage is unavailable. */ }
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch {
+      // The visual switch still works when storage is unavailable.
+    }
     document.dispatchEvent(new Event("exclusive-tint-themechange"));
   }
 
@@ -50,9 +54,13 @@ export function ThemeToggle() {
       aria-label={label}
       aria-pressed={theme === "light"}
       title={label}
-      className="theme-toggle inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/15 bg-zinc-900 text-amber-400 transition-colors hover:border-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
+      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line text-muted transition-colors duration-150 ease-out hover:border-line-strong hover:text-ink"
     >
-      {theme === "dark" ? <Sun aria-hidden="true" className="h-5 w-5" /> : <Moon aria-hidden="true" className="h-5 w-5" />}
+      {theme === "dark" ? (
+        <Sun aria-hidden="true" className="h-4 w-4" />
+      ) : (
+        <Moon aria-hidden="true" className="h-4 w-4" />
+      )}
     </button>
   );
 }

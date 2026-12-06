@@ -10,7 +10,7 @@ export function LanguageSwitcher() {
       type="button"
       onClick={toggleLocale}
       aria-label={locale === "es" ? "Switch to English" : "Cambiar a español"}
-      className="fixed right-4 bottom-4 z-[9999] rounded-full bg-amber-500 px-4 py-1.5 text-xs font-bold tracking-widest text-black shadow-lg shadow-amber-500/30 transition-all hover:bg-amber-400 active:scale-95"
+      className="inline-flex h-9 min-w-9 items-center justify-center rounded-full border border-line px-3 text-xs font-medium text-muted transition-colors duration-150 ease-out hover:border-line-strong hover:text-ink"
     >
       {locale === "es" ? "EN" : "ES"}
     </button>

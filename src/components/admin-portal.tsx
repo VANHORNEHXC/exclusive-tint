@@ -126,27 +126,27 @@ export function AdminPortal() {
   }
 
   return (
-    <main className="min-h-screen bg-black px-4 py-8 text-white sm:px-8 xl:px-14">
+    <main className="min-h-screen bg-canvas px-4 py-8 text-ink sm:px-8 xl:px-14">
       <div className="w-full">
-        <header className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6">
-          <div><p className="text-xs font-bold uppercase tracking-[0.25em] text-amber-400">Exclusive Tint</p><h1 className="mt-2 text-3xl font-black">Portal Admin</h1></div>
-          <div className="flex items-center gap-4"><ThemeToggle /><Link href="/" className="text-sm text-zinc-400 hover:text-white">Ver sitio</Link>{state && <button onClick={() => void logout()} className="flex items-center gap-2 text-sm text-zinc-400 hover:text-white"><LogOut className="h-4 w-4" /> Salir</button>}</div>
+        <header className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-line pb-6">
+          <div><p className="text-xs font-medium text-accent">Exclusive Tint</p><h1 className="mt-2 font-display text-3xl font-semibold tracking-tight">Portal Admin</h1></div>
+          <div className="flex items-center gap-4"><ThemeToggle /><Link href="/" className="text-sm text-muted transition-colors duration-150 hover:text-ink">Ver sitio</Link>{state && <button onClick={() => void logout()} className="flex items-center gap-2 text-sm text-muted transition-colors duration-150 hover:text-ink"><LogOut className="h-4 w-4" /> Salir</button>}</div>
         </header>
         {loading ? <p className="text-zinc-400">Cargando portal...</p> : !state ? (
-          <div className="mx-auto max-w-md rounded-2xl border border-white/10 bg-zinc-950 p-7">
-            <h2 className="text-xl font-bold">Acceso al equipo</h2>
-            <p className="mt-2 text-sm text-zinc-400">Inicia sesión con las credenciales del administrador.</p>
+          <div className="mx-auto max-w-md rounded-2xl border border-line bg-surface p-7">
+            <h2 className="font-display text-xl font-semibold tracking-tight">Acceso al equipo</h2>
+            <p className="mt-2 text-sm text-muted">Inicia sesión con las credenciales del administrador.</p>
             <form onSubmit={(event) => void submitLogin(event)} className="mt-6 space-y-4">
-              <label className="block text-sm">Usuario<input required autoComplete="username" value={login.username} onChange={(event) => setLogin({ ...login, username: event.target.value })} className="mt-1 w-full rounded-lg border border-white/15 bg-zinc-900 p-3" /></label>
-              <label className="block text-sm">Contraseña<input required type="password" autoComplete="current-password" value={login.password} onChange={(event) => setLogin({ ...login, password: event.target.value })} className="mt-1 w-full rounded-lg border border-white/15 bg-zinc-900 p-3" /></label>
-              <button disabled={busy} className="w-full rounded-lg bg-amber-500 p-3 font-bold text-black disabled:opacity-50">{busy ? "Entrando..." : "Entrar"}</button>
+              <label className="block text-sm">Usuario<input required autoComplete="username" value={login.username} onChange={(event) => setLogin({ ...login, username: event.target.value })} className="field mt-1" /></label>
+              <label className="block text-sm">Contraseña<input required type="password" autoComplete="current-password" value={login.password} onChange={(event) => setLogin({ ...login, password: event.target.value })} className="field mt-1" /></label>
+              <button disabled={busy} className="w-full rounded-lg bg-accent p-3 font-semibold text-accent-ink disabled:opacity-50">{busy ? "Entrando..." : "Entrar"}</button>
             </form>
             {error && <p role="alert" className="mt-4 text-sm text-red-300">{error}</p>}
           </div>
         ) : (
           <>
-            <div className="mb-7 flex flex-wrap gap-2 border-b border-white/10 pb-4" role="tablist" aria-label="Secciones del portal">
-              {tabs.map(({ id, label, Icon }) => <button key={id} role="tab" aria-selected={tab === id} onClick={() => setTab(id)} className={`flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${tab === id ? "bg-amber-500 text-black" : "bg-zinc-900 text-zinc-400 hover:text-white"}`}><Icon className="h-4 w-4" />{label}</button>)}
+            <div className="mb-7 flex flex-wrap gap-2 border-b border-line pb-4" role="tablist" aria-label="Secciones del portal">
+              {tabs.map(({ id, label, Icon }) => <button key={id} role="tab" aria-selected={tab === id} onClick={() => setTab(id)} className={`flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors duration-150 ease-out ${tab === id ? "bg-accent text-accent-ink" : "bg-surface text-muted hover:text-ink"}`}><Icon className="h-4 w-4" />{label}</button>)}
             </div>
             {tab === "orders" && <AdminOrders orders={state.orders} onSaved={reload} />}
             {tab === "analytics" && <Analytics data={state.analytics} />}

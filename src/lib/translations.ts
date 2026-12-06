@@ -5,20 +5,27 @@ export const translations: Record<Locale, Record<string, string>> = {
     // Nav
     'nav.simulador': 'Simulador',
     'nav.servicios': 'Servicios',
-    'nav.tecnologia': 'Tecnología Térmica',
+    'nav.tecnologia': 'Comparativa',
     'nav.precios': 'Paquetes',
     'nav.opiniones': 'Opiniones',
 
     // CTA
-    'cta.agendar': 'Agendar Cita',
-    'cta.probar': 'Probar Tonalidades',
+    'cta.agendar': 'Agendar cita',
+    'cta.probar': 'Probar tonalidades',
     'whatsapp.cta': 'Cotiza 24/7 por WhatsApp',
     'whatsapp.ctaMobile': 'Cotiza 24/7',
 
     // Hero
-    'hero.heading': 'Polarizado Cerámico & Protección de Élite para tu Auto',
+    'hero.heading': 'Frío por dentro. Impecable por fuera.',
     'hero.sub':
-      'Rechaza hasta un 96% del calor infrarrojo y el 99.9% de los rayos UV con películas nano-cerámicas de grado aeroespacial y corte computarizado.',
+      'Polarizado cerámico, PPF y coating con corte digital de precisión.',
+    'hero.caption': 'Instalación en estudio',
+    'hero.statUv': '99.9%',
+    'hero.statUvLabel': 'Rayos UV bloqueados',
+    'hero.statIr': '96%',
+    'hero.statIrLabel': 'Calor infrarrojo rechazado',
+    'hero.statWarranty': 'De por vida',
+    'hero.statWarrantyLabel': 'Garantía en película cerámica',
 
     // Badge
     'badge.bot': 'Atención por WhatsApp',
@@ -38,33 +45,40 @@ export const translations: Record<Locale, Record<string, string>> = {
     'marquee.title': 'Corte digital certificado para vehículos de alta gama',
 
     // Banner
-    'banner.title': '¿Tienes una consulta?',
+    'banner.title': 'Cotiza hoy.',
     'banner.sub':
-      'Puedes solicitar tu cotización 24/7. Envíanos por WhatsApp los datos de tu vehículo y el servicio que deseas.',
+      'Envíanos por WhatsApp el modelo de tu vehículo y el servicio que buscas.',
     'banner.cta': 'Cotiza 24/7 por WhatsApp',
 
     // Footer
-    'footer.copy': '© 2025 Exclusive Tint. Todos los derechos reservados.',
+    'footer.copy': '© 2026 Exclusive Tint. Todos los derechos reservados.',
   },
 
   en: {
     // Nav
     'nav.simulador': 'Simulator',
     'nav.servicios': 'Services',
-    'nav.tecnologia': 'Thermal Tech',
+    'nav.tecnologia': 'Before & After',
     'nav.precios': 'Packages',
     'nav.opiniones': 'Reviews',
 
     // CTA
-    'cta.agendar': 'Book Appointment',
-    'cta.probar': 'Try Shades',
+    'cta.agendar': 'Book appointment',
+    'cta.probar': 'Try shades',
     'whatsapp.cta': 'Get a WhatsApp quote 24/7',
     'whatsapp.ctaMobile': 'Quote 24/7',
 
     // Hero
-    'hero.heading': 'Ceramic Tint & Elite Protection for Your Car',
+    'hero.heading': 'Cool inside. Flawless outside.',
     'hero.sub':
-      'Blocks up to 96% of infrared heat and 99.9% UV rays with aerospace‑grade nano‑ceramic films and computer‑precision cutting.',
+      'Ceramic tint, paint protection and coating, precision-cut for your car.',
+    'hero.caption': 'Studio installation',
+    'hero.statUv': '99.9%',
+    'hero.statUvLabel': 'UV rays blocked',
+    'hero.statIr': '96%',
+    'hero.statIrLabel': 'Infrared heat rejected',
+    'hero.statWarranty': 'Lifetime',
+    'hero.statWarrantyLabel': 'Ceramic film warranty',
 
     // Badge
     'badge.bot': 'WhatsApp contact',
@@ -84,12 +98,12 @@ export const translations: Record<Locale, Record<string, string>> = {
     'marquee.title': 'Digital computer‑cut certified for high‑end vehicles',
 
     // Banner
-    'banner.title': 'Have a question?',
+    'banner.title': 'Get a quote today.',
     'banner.sub':
-      'You can request a quote 24/7. Send us your vehicle details and the service you need on WhatsApp.',
+      'Send us your vehicle model and the service you need on WhatsApp.',
     'banner.cta': 'Get a WhatsApp quote 24/7',
 
     // Footer
-    'footer.copy': '© 2025 Exclusive Tint. All rights reserved.',
+    'footer.copy': '© 2026 Exclusive Tint. All rights reserved.',
   },
 };
